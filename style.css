@@ -1,0 +1,282 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.containar{
+    width: 85%;
+    margin: auto;
+}
+.header{
+    height: 100vh;
+    background: url(headerbg.png);
+    background-size: cover;
+    background-position: center;
+}
+.nav{
+    background-color: black;
+    padding: 20px 0px;
+}
+.logo{
+    float: left;
+}
+.logo a{
+    color: white;
+    text-decoration: none;
+}
+.main-nav{
+    float: right;
+}
+.logo a{
+    font-size: 30px;
+    font-weight: 100;
+    letter-spacing: 1px;
+    color: white;
+    font-family: arial;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.main-nav ul{
+    margin-top: 10px;
+}
+.main-nav ul li{
+    display: inline;
+}
+.main-nav ul li a{
+    margin-right: 15px;
+    font-size: 16px;
+    font-weight: 100px;
+    letter-spacing: 1px;
+    color: white;
+    font-family: arial;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.main-nav ul li a:hover{
+    color: yellow;
+}
+.hero{
+    text-align: center;
+    width: 80%;
+    margin: 100px;
+}
+.hero h1{
+    font-family: arial;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    font-size: 60px;
+    letter-spacing: 2px;
+}
+hr{
+    border:solid 1px #61c2f7;
+    width: 50%;
+    margin: 20px auto;
+}
+.hero p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
+    font-size: 18px;
+    margin: 25px 25%;
+    line-height: 1.5;
+}
+.hero a{
+    text-decoration: none;
+    color: #fff;
+    border: solid 1px #61c2f7;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px 20px;
+    letter-spacing: 2px;
+}
+.design{
+    text-align: center;
+    background-color: #eee;
+    padding: 30px 0px;
+}
+.design h2{
+    font-size: 35px;
+    letter-spacing: 2px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.design p{
+    color: #828282;
+    text-align: justify;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    line-height: 1.5 ;
+    margin-top: 30px;
+    margin: 0px 180px;
+}
+.icons{
+    padding: 50px 0px;
+}
+.row{
+    width: 90%;
+    margin: auto;
+}
+.icon{
+    float: left;
+    text-align: center;
+    width: 33%;
+    padding: 0 20px;
+}
+.icon i{
+    background-color: #61c2f7;
+    color: #fff;
+    padding: 22px;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+.icon h3{
+    font-family: arial;
+    color: black;
+    letter-spacing: 1px;
+} 
+.icon p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #828282;
+    line-height: 1.5;
+    font-size: 18px;
+}
+.gallery{
+    padding: 50px 0px;
+ }
+.info{
+    text-align: center;
+}
+.info h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: black;
+    font-size: 36px;
+    letter-spacing: 1px;
+}
+.info p{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #828282;
+    font-size: 18px;
+    margin-bottom: 28px;
+}
+.x-row{
+    width: 100%;
+}
+.x-row .item{
+    width: 31.2%;
+    margin: 1%;
+    float: left;
+    position: relative;
+}
+.x-row .item img{
+    width: 100%
+}
+.overlay{
+    position: absolute;
+    top: 0;right: 0;bottom: 0;left: 0;
+    background-color: rgba(150, 200, 255, 0.6);
+    text-align: center;
+}
+.overlay i{
+    font-size: 50px;
+    color: #fff;
+    margin-top: 150px;
+    margin-left: 20px;
+}
+.contact{
+    background-image:url(contactbg.png);
+    background-size: cover;
+    height: 600px;
+    padding: 50px 0;
+    position: relative;
+}
+.contact-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background-color: rgba(45, 57, 80,.8);
+}
+.contact-info {
+    text-align: center;
+    margin-top: 100px;
+}
+.contact-info h2 {
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: white;
+}
+.contact-info p {
+    color: #828281;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 40px;
+}
+.contact-form {
+    width: 600px;
+    text-align: center;
+    margin: 20px auto;
+}
+.contact-form input[type=text],input[type=email], textarea {
+    width: 600px;
+    padding: 15px;
+    margin-bottom: 15px;
+    background: transparent;
+    display: block;
+}
+span{
+    background: transparent;
+    padding: 10px 30px;
+    color: white;
+    font-size: 16px;
+    margin-left: 40px;
+    color: white;
+    float: left;
+}
+input[type=checkbox]{
+    margin-right: 20px;
+}
+input[type=submit]{
+    background: transparent;
+    padding: 10px 30px;
+    color: white;
+    font-size: 16px;
+    border: solid 1px #61c2f7;
+}
+.footer{
+    padding: 25px;
+    background-color: #eee;
+    text-align: right;
+}
+.footer a{
+    text-decoration: none;
+    font-size: 36px;
+    margin: 5px;
+    color: #61c2f7;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
